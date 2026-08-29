@@ -1,0 +1,320 @@
+{
+  "actions": [],
+  "allow_import": 1,
+  "allow_rename": 0,
+  "autoname": "naming_series:",
+  "creation": "2026-08-26 13:00:00",
+  "default_view": "List",
+  "doctype": "DocType",
+  "document_type": "Document",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "naming_series",
+    "company",
+    "posting_date",
+    "column_break_main",
+    "status",
+    "quotation",
+    "amended_from",
+    "party_section",
+    "opportunity",
+    "opportunity_owner",
+    "column_break_party",
+    "customer",
+    "sales_user",
+    "currency",
+    "items_section",
+    "default_markup_percent",
+    "items",
+    "cost_summary_section",
+    "material_cost",
+    "labour_cost",
+    "outsourcing_cost",
+    "column_break_costs",
+    "total_cost",
+    "markup_percent",
+    "selling_price",
+    "margin_percent",
+    "notes_section",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Series",
+      "options": "EST-.YYYY.-",
+      "reqd": 1,
+      "set_only_once": 1
+    },
+    {
+      "fieldname": "company",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Company",
+      "options": "Company",
+      "remember_last_selected_value": 1,
+      "reqd": 1
+    },
+    {
+      "default": "Today",
+      "fieldname": "posting_date",
+      "fieldtype": "Date",
+      "in_list_view": 1,
+      "label": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "column_break_main",
+      "fieldtype": "Column Break"
+    },
+    {
+      "default": "Draft",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Status",
+      "no_copy": 1,
+      "options": "Draft\nApproved\nQuoted\nCancelled",
+      "read_only": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "quotation",
+      "fieldtype": "Link",
+      "label": "Quotation",
+      "no_copy": 1,
+      "options": "Quotation",
+      "read_only": 1
+    },
+    {
+      "fieldname": "amended_from",
+      "fieldtype": "Link",
+      "label": "Amended From",
+      "no_copy": 1,
+      "options": "Estimation",
+      "print_hide": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "party_section",
+      "fieldtype": "Section Break",
+      "label": "Customer & Opportunity"
+    },
+    {
+      "fieldname": "opportunity",
+      "fieldtype": "Link",
+      "in_standard_filter": 1,
+      "label": "Opportunity",
+      "options": "Opportunity",
+      "reqd": 1
+    },
+    {
+      "fetch_from": "opportunity.opportunity_owner",
+      "fieldname": "opportunity_owner",
+      "fieldtype": "Link",
+      "hidden": 1,
+      "label": "Opportunity Owner",
+      "options": "User",
+      "read_only": 1
+    },
+    {
+      "fieldname": "column_break_party",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "customer",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "in_standard_filter": 1,
+      "label": "Customer",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "sales_user",
+      "fieldtype": "Link",
+      "label": "Sales User",
+      "options": "User"
+    },
+    {
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "label": "Currency",
+      "options": "Currency"
+    },
+    {
+      "fieldname": "items_section",
+      "fieldtype": "Section Break",
+      "label": "Item / Scope"
+    },
+    {
+      "default": "20",
+      "description": "Default markup applied to new item rows. Each row can override this.",
+      "fieldname": "default_markup_percent",
+      "fieldtype": "Percent",
+      "label": "Default Markup %"
+    },
+    {
+      "fieldname": "items",
+      "fieldtype": "Table",
+      "label": "Items",
+      "options": "Estimation Item",
+      "reqd": 1
+    },
+    {
+      "fieldname": "cost_summary_section",
+      "fieldtype": "Section Break",
+      "label": "Cost Summary"
+    },
+    {
+      "fieldname": "material_cost",
+      "fieldtype": "Currency",
+      "label": "Material Cost",
+      "options": "currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "labour_cost",
+      "fieldtype": "Currency",
+      "label": "Labour Cost",
+      "options": "currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "outsourcing_cost",
+      "fieldtype": "Currency",
+      "label": "Outsourcing Cost",
+      "options": "currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "column_break_costs",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "total_cost",
+      "fieldtype": "Currency",
+      "in_list_view": 1,
+      "label": "Total Cost",
+      "options": "currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "markup_percent",
+      "fieldtype": "Percent",
+      "label": "Markup %",
+      "read_only": 1
+    },
+    {
+      "bold": 1,
+      "fieldname": "selling_price",
+      "fieldtype": "Currency",
+      "in_list_view": 1,
+      "label": "Selling Price",
+      "options": "currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "margin_percent",
+      "fieldtype": "Percent",
+      "label": "Margin %",
+      "read_only": 1
+    },
+    {
+      "collapsible": 1,
+      "fieldname": "notes_section",
+      "fieldtype": "Section Break",
+      "label": "Notes"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text Editor",
+      "label": "Notes"
+    }
+  ],
+  "grid_page_length": 50,
+  "index_web_pages_for_search": 1,
+  "is_submittable": 1,
+  "links": [
+    {
+      "link_doctype": "Quotation",
+      "link_fieldname": "custom_estimation"
+    }
+  ],
+  "modified": "2026-08-26 13:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Sales CRM",
+  "name": "Estimation",
+  "naming_rule": "By \"Naming Series\" field",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "amend": 1,
+      "cancel": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Sales Manager",
+      "share": 1,
+      "submit": 1,
+      "write": 1
+    },
+    {
+      "create": 1,
+      "email": 1,
+      "export": 1,
+      "if_owner": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "Sales User",
+      "share": 1,
+      "submit": 1,
+      "write": 1
+    },
+    {
+      "cancel": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "submit": 1,
+      "write": 1,
+      "amend": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [
+    {
+      "color": "Gray",
+      "title": "Draft"
+    },
+    {
+      "color": "Green",
+      "title": "Approved"
+    },
+    {
+      "color": "Blue",
+      "title": "Quoted"
+    },
+    {
+      "color": "Red",
+      "title": "Cancelled"
+    }
+  ],
+  "title_field": "customer",
+  "track_changes": 1
+}

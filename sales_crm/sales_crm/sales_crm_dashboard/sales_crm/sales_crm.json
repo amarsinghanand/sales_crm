@@ -1,0 +1,40 @@
+{
+  "cards": [
+    {
+      "card": "Total Pipeline Value"
+    },
+    {
+      "card": "Weighted Pipeline"
+    },
+    {
+      "card": "Quotation Value"
+    },
+    {
+      "card": "Won Value"
+    },
+    {
+      "card": "Lost Value"
+    },
+    {
+      "card": "Overdue Follow-ups"
+    }
+  ],
+  "charts": [
+    {
+      "chart": "Opportunities by Hot / Warm / Cold",
+      "width": "Full"
+    }
+  ],
+  "creation": "2026-08-26 13:00:00",
+  "dashboard_name": "Sales CRM",
+  "docstatus": 0,
+  "doctype": "Dashboard",
+  "idx": 0,
+  "is_default": 0,
+  "is_standard": 1,
+  "modified": "2026-08-26 13:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Sales CRM",
+  "name": "Sales CRM",
+  "owner": "Administrator"
+}

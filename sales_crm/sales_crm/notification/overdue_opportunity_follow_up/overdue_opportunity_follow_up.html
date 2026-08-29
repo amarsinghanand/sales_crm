@@ -1,0 +1,10 @@
+<p>{{ _("Hello") }},</p>
+<p>
+	{{ _("Follow-up for Opportunity") }} <b>{{ doc.name }}</b>
+	({{ doc.customer_name or doc.party_name }})
+	{{ _("was due on") }} {{ doc.custom_next_follow_up_date }}
+	{{ _("and the opportunity is still open.") }}
+</p>
+<p>
+	<a href="{{ frappe.utils.get_url_to_form(doc.doctype, doc.name) }}">{{ _("Open Opportunity") }}</a>
+</p>

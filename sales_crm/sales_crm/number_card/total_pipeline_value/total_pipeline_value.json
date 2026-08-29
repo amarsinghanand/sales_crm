@@ -1,0 +1,23 @@
+{
+  "creation": "2026-08-26 13:00:00",
+  "docstatus": 0,
+  "doctype": "Number Card",
+  "document_type": "Opportunity",
+  "dynamic_filters_json": "[]",
+  "filters_json": "[]",
+  "function": "Sum",
+  "idx": 0,
+  "is_public": 1,
+  "is_standard": 1,
+  "label": "Total Pipeline Value",
+  "method": "sales_crm.sales_crm.number_cards.get_total_pipeline_value",
+  "modified": "2026-08-26 13:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Sales CRM",
+  "name": "Total Pipeline Value",
+  "owner": "Administrator",
+  "show_full_number": 1,
+  "show_percentage_stats": 0,
+  "stats_time_interval": "Daily",
+  "type": "Custom"
+}
