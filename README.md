@@ -153,7 +153,7 @@ Custom fields (not DocTypes) on standard documents:
 
 ## 7. Time taken
 
-About **3.5 hours** including design, implementation, install, and documentation.
+About **3.0 hours** including design, implementation, install, and documentation.
 
 ---
 
